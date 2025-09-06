@@ -1,0 +1,360 @@
+  *{
+     margin: 0px; 
+    padding: 0px; 
+}
+
+
+
+body{
+     color: white;  
+
+}
+nav{
+    width: 99vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 50px;
+     background-color: rgb(152, 165, 172); 
+    font-size: 20px;
+     background-image: url('images3.jpeg'); 
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+}
+nav ul a {
+    margin: 0 20px;
+     list-style: none; 
+    color: white;
+}
+.left{
+    font-size: 1.9rem;
+}
+.one{
+    width: 99vw;
+    height: 90vh;
+    display: flex;
+
+}
+.first{
+    height: 90vh;
+    width: 50vw;
+    justify-content: center;
+    align-items: center;
+     background-image: url('image1.avif');  
+}
+
+
+.second{
+    height: 90vh;
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+     align-items: center;
+
+
+}
+
+.first h1 {
+     padding-top: 100px; 
+     font-size: 45px; 
+    padding-left: 100px;
+    color: rgb(214, 209, 202);
+}
+ .first h2 {
+    padding-left: 80px;
+    color: rgb(248, 181, 87);
+    font-size: 40px;
+    padding-top: 0px; 
+    margin-top: 0px;
+}
+.second{
+      background-image: url('image9.avif');  
+}
+.first p {
+    padding-bottom: 12px;
+    padding-left: 80px;
+    font-size: 25px;
+    padding-top: 30px;
+}
+.first button {
+    background-color:rgba(6, 156, 99, 0.26);
+    color: white;
+    width: 120px;
+    height: 30px; 
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-left: 100px;
+}
+.photo{
+    width: 250px;
+    height: 450px;
+     overflow: hidden;
+     margin-left: 400px;
+     border-radius: 10px;
+}
+.photo img{
+    width: 300px;
+    object-fit: cover;
+} 
+
+html{
+    scroll-behavior: smooth;
+}
+
+.two{
+     width: 99vw;
+     height: 290px;
+      display: flex; 
+        background-image: url("tree.jpeg"); 
+} 
+.about{
+    height: 45vh;
+    width: 50vh;
+}
+.about img{
+    width: 320px;
+    object-fit: cover;
+    height: 45vh;
+      border-radius: 100%;  
+} 
+.my{
+    height: 50vh;
+    width: 99vw;
+}
+.my p{
+    margin-left: 120px; 
+  margin-top: 35px; 
+   margin-bottom: 50px;  
+   color: black;
+     font-size: 1.3rem; 
+} 
+.my h1{
+    margin-left: 320px; 
+  font-size: 4rem;
+   color: black;
+
+}
+.my img{
+    width: 160vh;
+    object-fit: cover;
+    height: 45vh;
+}
+.three{
+    width: 99vw;
+    height: 290px;
+     background-image: url("tree1.webp");  
+     
+}
+  .three h1{
+    color: rgb(168, 41, 41);
+       justify-content: center ;   
+       text-align: center;  
+        
+  } 
+  .div {
+    width: 213vh; 
+    height:30px ;
+    font-size: 2rem;
+  }
+  
+.skill{
+    width: 99vw;
+    height: 18.5vw;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+.skill1{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin-top: 45px; 
+    background-image: url("html.png");
+    border-radius: 20px;
+   
+   
+}
+.skill2{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+      margin-top: 45px;
+       background-image: url("css.png");
+        border-radius: 20px;
+   
+}
+.skill3{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+      margin-top: 45px;
+       background-image: url("js.png");
+        border-radius: 20px;
+   
+}
+.skill4{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+      margin-top: 45px;
+       background-image: url("react.jpeg");
+        border-radius: 20px;
+   
+}
+.skill5{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+      margin-top: 45px;
+       background-image: url("mogo.jpeg");
+        border-radius: 20px;
+
+   
+}
+.four{
+    width: 99vw;
+    height: 106vh;
+    background-color: aqua;
+    font-size: 1.5rem;
+    background-image: url("tree1.webp");
+}
+.four h1{
+     display: flex; 
+      justify-content: center ;
+      font-size: 3.5rem;  
+      color: rgb(168, 41, 41); 
+
+}
+.project{
+    width: 57vw;
+    height: 44vw;
+     margin-left: 20vw;
+     display: flex;
+
+}
+.project img{
+    object-fit: contain;
+}
+.five{
+    width: 99vw;
+    height: 105vh;
+     background-color: black;  
+}
+.inform p{
+      font-size: 3.5rem; 
+         margin-left: 550px;   
+}
+.full{
+  width: 98.6vw;
+  height: 93vh;
+    display: flex;  
+  margin-top: 10px;
+align-items: center;
+
+}
+.short{
+  width: 50vw;
+  height: 93vh;
+  display: flex; 
+  justify-content: center; 
+}
+.long{
+  width: 50vw;
+  height: 93vh;
+}
+form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 100px;
+}
+
+.name  {
+    margin-bottom: 15px;
+}
+.email {
+    margin-bottom: 15px;
+}
+.message{
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button[type="submit"] {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button[type="submit"]:hover {
+    background-color: green;
+    }
+    .contact-left {
+    margin-top: 20vh;
+}
+.contact-left h1 {
+    font-size: 35px;
+    color: hsla(295, 100%, 50%, 0.719);
+}
+    
+    .contact-left p{
+    margin-top: 10px; 
+    font-size: 20px;
+}
+.contact-left p i{
+    color: #ff004f;
+    margin-right: 15px;
+    font-size: 20px;
+}
+.social-icons{
+    margin-top: 30px;
+}
+.social-icons a{
+    text-decoration: none;
+    font-size: 25px;
+    margin-right: 15px;
+    color: #ababab;
+    display: inline-block;
+    transition: transform 0.5s;
+}
+.social-icons a:hover{
+    color: #ff004f;
+    transform: translateY(-4px);
+}
+.btn.btn2{
+    display: inline-block; 
+    background: #ff004f;
+    margin-top: 50px;
+    border-radius: 5px;
+    width: 150px;
+    height: 30px;
+}
+
+ 
+
+
+
